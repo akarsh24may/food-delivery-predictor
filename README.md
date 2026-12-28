@@ -8,10 +8,10 @@ A beginner-friendly end-to-end machine learning project that explores, cleans, a
 
 ```text
 food-delivery-predictor/
-├── delivery_predictor_project_beginner_colab.ipynb
+├── delivery_predictor_project_colab.ipynb
 ├── README.md
 └── data/
-    └── food_orders_project.csv   # Add your dataset here (not committed if simulated/private)
+    └── food_orders_project.csv  
 ```
 
 ## Quick Start (Google Colab)
